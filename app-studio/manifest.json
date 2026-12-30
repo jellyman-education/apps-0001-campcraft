@@ -74,6 +74,48 @@
       "description": "Continue reviewing the categories and track packing progress.",
       "image": "screenshots/screenshot-03.jpg",
       "assetId": "camping-planner-3"
+    },
+    {
+      "title": "Solo hiking setup",
+      "description": "Configure a two-day solo hiking trip with remote facilities.",
+      "image": "screenshots/screenshot-04.jpg",
+      "assetId": "camping-planner-4"
+    },
+    {
+      "title": "Lightweight packing list",
+      "description": "Generate gear suited to hiking and a smaller group.",
+      "image": "screenshots/screenshot-05.jpg",
+      "assetId": "camping-planner-5"
+    },
+    {
+      "title": "Packing progress",
+      "description": "Tick off packed shelter items and track completion.",
+      "image": "screenshots/screenshot-06.jpg",
+      "assetId": "camping-planner-6"
+    },
+    {
+      "title": "Family caravan trip",
+      "description": "Generate a week-long family caravan packing list for a powered site.",
+      "image": "screenshots/screenshot-07.jpg",
+      "assetId": "camping-planner-7"
+    },
+    {
+      "title": "Family-specific essentials",
+      "description": "Review child-specific clothing, sleeping gear and activity items.",
+      "image": "screenshots/screenshot-08.jpg",
+      "assetId": "camping-planner-8"
+    },
+    {
+      "title": "Overnight car camping",
+      "description": "Generate a checklist for a cold overnight fishing trip sleeping in the car.",
+      "image": "screenshots/screenshot-09.jpg",
+      "assetId": "camping-planner-9"
+    },
+    {
+      "title": "Fishing essentials",
+      "description": "Review fishing-specific gear and mark items packed.",
+      "image": "screenshots/screenshot-10.jpg",
+      "assetId": "camping-planner-10"
     }
   ]
 }
