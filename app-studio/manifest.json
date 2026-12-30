@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "camping-planner",
+  "category": "Lifestyle & Planning",
+  "name": "Campcraft",
+  "icon": "⌂",
+  "tagline": "Generate a customised packing checklist for your next camping trip.",
+  "purpose": "Plan a camping trip using six simple settings. Campcraft generates a practical equipment checklist based on your trip style, group size, duration, conditions, facilities and main activity, so you can prepare systematically.",
+  "features": [
+    "Six trip-profile settings",
+    "Dynamic packing checklist by category",
+    "Check items off and monitor packing progress",
+    "Copy or print your checklist"
+  ],
+  "steps": [
+    [
+      "Describe your trip",
+      "Choose the type of camping, number of people and trip duration."
+    ],
+    [
+      "Set the conditions",
+      "Specify the expected weather, available facilities and main activity."
+    ],
+    [
+      "Review the checklist",
+      "Check the suggested items by category and adapt them to your group."
+    ],
+    [
+      "Track and share",
+      "Tick items off as you pack, or copy or print the checklist for use outside the app."
+    ]
+  ],
+  "repository": "https://github.com/jellyman-education/campcraft",
+  "launchUrl": "https://jellyman-education.github.io/campcraft/",
+  "version": null,
+  "releaseNote": "Live site verified 30 December 2026",
+  "audience": "First-time campers, families and anyone organising an outdoor trip.",
+  "why": "A context-specific checklist makes preparation easier and helps avoid forgetting essentials.",
+  "requirements": "A modern browser. Review current weather, campsite rules and local safety requirements independently.",
+  "examples": [
+    [
+      "Family weekend away",
+      "A family is planning two nights at a campsite with basic facilities.",
+      "Set the group size, length of stay and campsite conditions to generate a checklist. Review bedding, cooking, food and hygiene requirements.",
+      "A tailored packing list for the group."
+    ],
+    [
+      "Fishing camping trip",
+      "A camper is planning an overnight trip focused on fishing.",
+      "Select the appropriate trip and activity settings, review the generated essentials and add any specialised equipment required for the location.",
+      "A practical checklist to review before departure."
+    ]
+  ],
+  "tips": [
+    "Check current conditions and campsite restrictions before leaving.",
+    "Adjust the list for individual needs, food quantities and specialised gear.",
+    "Copy or print your list if you may lose internet access."
+  ],
+  "screenshots": [
+    {
+      "title": "Trip configuration",
+      "description": "Set the trip style, group size, duration, weather, facilities and activity.",
+      "image": "screenshots/screenshot-01.jpg",
+      "assetId": "camping-planner-1"
+    },
+    {
+      "title": "Packing checklist",
+      "description": "Review suggested items in the checklist.",
+      "image": "screenshots/screenshot-02.jpg",
+      "assetId": "camping-planner-2"
+    },
+    {
+      "title": "Checklist continuation",
+      "description": "Continue reviewing the categories and track packing progress.",
+      "image": "screenshots/screenshot-03.jpg",
+      "assetId": "camping-planner-3"
+    }
+  ]
+}
